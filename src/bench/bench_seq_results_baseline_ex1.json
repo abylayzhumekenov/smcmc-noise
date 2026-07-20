@@ -1,0 +1,12 @@
+{
+  "variant": "baseline",
+  "ex": "ex1",
+  "n": 20,
+  "t": 30,
+  "niter": 100,
+  "nprev": 500,
+  "median_s": 1.1884430646896362,
+  "median_per_iter_us": 11884.430646896362,
+  "alloc_per_iter_kb": 40380.934609375
+}
+

@@ -1,0 +1,5 @@
+sde @ git+https://github.com/thiery-lab/manifold-mcmc-for-diffusions.git
+matplotlib
+arviz
+corner
+h5py

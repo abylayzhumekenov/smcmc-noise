@@ -1,0 +1,12 @@
+{
+  "variant": "inplace",
+  "ex": "ex3",
+  "n": 2,
+  "t": 100,
+  "niter": 100,
+  "nprev": 20,
+  "median_s": 0.02392292022705078,
+  "median_per_iter_us": 239.2292022705078,
+  "alloc_per_iter_kb": 18.60546875
+}
+

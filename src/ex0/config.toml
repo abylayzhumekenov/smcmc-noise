@@ -1,0 +1,25 @@
+[model]
+n = 20
+m = 1
+
+[data]
+t = 30
+delta = 1.0
+
+[smcmc]
+niter = 10000
+nprev = 50
+stepsize = 0.25
+warmup = 500
+mix_prob = 0.2
+target_rate = 0.234
+stepsize_adapt_rate = 0.01
+
+[pf]
+n_particles = 10000
+
+[sweep]
+delta_powers = [0, 2, 4, 6, 8, 10, 12, 14, 16]
+
+[rng]
+seed = 42

@@ -1,0 +1,12 @@
+{
+  "variant": "opt",
+  "ex": "ex4",
+  "n": 100,
+  "t": 100,
+  "niter": 100,
+  "nprev": 5,
+  "median_s": 5.066925048828125,
+  "median_per_iter_us": 50669.25048828125,
+  "alloc_per_iter_kb": 52022.441328125
+}
+

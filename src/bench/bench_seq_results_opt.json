@@ -1,0 +1,9 @@
+{
+  "variant": "opt",
+  "niter": 100,
+  "nprev": 50,
+  "median_s": 0.014790534973144531,
+  "median_per_iter_us": 147.9053497314453,
+  "alloc_per_iter_kb": 193.786796875
+}
+

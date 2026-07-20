@@ -1,0 +1,33 @@
+[model]
+n = 20
+m = 1
+
+[data]
+t = 30
+
+[smcmc]
+niter = 10000
+nprev = 50
+stepsize = 0.25
+warmup = 500
+mix_prob = 0.2
+target_rate = 0.234
+stepsize_adapt_rate = 0.01
+
+[jmcmc]
+niter = 20000
+stepsize_base = 0.25
+warmup = 500
+ks = [1, 5, 10, 15, 20, 25, 30]
+adapt_every = 50
+target_rate = 0.234
+
+[plot]
+plot_k = [5, 10, 15, 20, 25, 30]
+demo_i = 2
+
+[sweep]
+nprev = [1, 5, 10, 20, 50, 100, 200, 500, 1000]
+
+[rng]
+seed = 42
